@@ -1,0 +1,31 @@
+1. Decide no if roles
+    user --->
+    admin -->
+2.Decide the routes for each user 
+    common routes for every application
+        /Register
+        /Login
+    /track/:id ---> to track all my food items eaten till date
+    /track/:id/:date ----> show me the food i have eaten on a specific date
+    /foods ---> to show all food items in the db
+    /foods/:name ---> seaarch for a specific food items
+    /addfood ---> to add the food data in  food db
+    /users -----> to get all users in the response only admin can get all the users though
+3.Deciding the methods for each route
+    /Register---- post -- to store the user data in db
+    /login -------post ---validate a user
+    /addfoodtrack-post ---to add food items i have eaten
+    /addfood------post----admin will add the food items in db
+    /track -------get-----show me all food items i have eaten till date
+    /track/:date--get-----i get data of eaten food on a mentioned date
+    /foods--------get-----see all the food items available in the db
+    /foods/:name--get-----get a specific food items
+    /users--------get-----get all the users 
+4.Deciding security
+    register and login routes -  public routes where we will use jwt authentication
+    all the other routes      -  private routes where we will use the jwt token to validate the user
+5.Deciding database collections 
+    1.users collections ---> to store the user data
+    2.tracks collections ---> to store the food data eaten by the user 
+    3.foods collections -----> to store all the food items
+    
