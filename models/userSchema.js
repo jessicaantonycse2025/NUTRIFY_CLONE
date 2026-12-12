@@ -13,7 +13,7 @@ let userSchema=mongoose.Schema({
     email:{
         type:String,
         unique:[true,"Email already Registered"],
-        required:[true,"Email is Mandartory"]
+        required:[true,"Email is Mandatory"]
     },
     password:{
         type:String,
@@ -30,8 +30,8 @@ let userSchema=mongoose.Schema({
     },
     role:{
         type:String,
-        required:[true,"Role is Mandatory"],
-        enum:["user","admin"]
+        enum:["user","admin"],
+        default:"user"
     }
 },{timestamps:true})
 
